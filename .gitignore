@@ -1,0 +1,35 @@
+# Data files
+*.fits
+*.npy
+*.npz
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac files
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Large folders (if any)
+AOsims/output_files
+AOsims/input_files
+
+# Large notebooks (excluded due to GitHub 100MB limit)
+AOsims/PyWFS_closed_loop-3sided.ipynb
+AO/PyWFS/Impact_of_camera_noise_on_PyWFS_GRS_ref_bias.ipynb
+AOsims/PyWFS_modulation_check.ipynb
+AOsims/PyWFS_transfer_func.ipynb
+AO/PyWFS/PyramidWFS_mysim_Insensity_vs_phase_animations.ipynb
+AOsims/PyWFS/nPyWFS/PyWFS_closed_loop_nsided_with_n5.ipynb
+AOsims/n_sides_PyWFS.ipynb
+AO/PyWFS/PyWFS_tests/PyramidWFS_mysim_Insensity_vs_phase_animations.ipynb
